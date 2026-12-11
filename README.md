@@ -49,10 +49,10 @@ I'm a software engineer in San José, California. I build backend and cloud syst
 | :-- | :-- | :-- |
 | 🩺 **[HealthPulse AI](https://github.com/MitanshGor/healthAI-business)** | Multi-agent coach over HealthKit and wearable streams: HRV, sleep and load in, a daily plan out. Tree-of-Thoughts reasoning, +25% readiness prediction accuracy in beta | LangGraph · Next.js · Node · Swift · AWS |
 | 🧪 **Wearable exercise agent benchmark** | Research comparing six agentic setups for exercise prescription. Finding: deterministic load precomputation beats multi-agent graph orchestration on rubric compliance and cost | Python · LLM agents · evals |
-| 🚗 **[RL Autonomous Driving](https://github.com/MitanshGor/RL-AutonomousDriving-CS-272)** | PPO / A3C agents in HighwayEnv with custom construction zones (CS 272 team project) | Python · Gymnasium · PyTorch |
+| 🚗 **[RL Autonomous Driving](https://github.com/MitanshGor/RL-AutonomousDriving-CS-272)** | PPO, DQN and SAC agents in HighwayEnv with custom construction zones (CS 272 team project) | Python · Gymnasium · Stable-Baselines3 |
 | 🛰️ **[CARLA simulation platform](https://github.com/MitanshGor/SSRCP_FLASK)** | Deep RL with Bird's-Eye-View sensor fusion in CARLA, plus live telemetry to a React dashboard. −20% collisions, 100% task completion on urban benchmarks | CARLA · Flask · React · TypeScript |
 | 🎞️ **[RL-algos](https://github.com/MitanshGor/RL-algos)** | 3Blue1Brown-style animations of RL algorithms and their math | ManimGL · NumPy · LaTeX |
-| 📄 **[Resume ↔ JD Agent](https://github.com/MitanshGor/Resume_JD_Agent)** | Agentic RAG that scores a resume against a job description and suggests fixes (85% role-match accuracy) | LangGraph · Pinecone · CockroachDB |
+| 📄 **[Resume ↔ JD Agent](https://github.com/MitanshGor/Resume_JD_Agent)** | Scores a resume against a job description and suggests targeted fixes | React · Flask · OpenAI |
 | 🦠 **Synthetic malware features** | WGAN-GP + Word2Vec to generate synthetic malware feature vectors (+15% classifier accuracy) | PyTorch · WGAN-GP |
 
 ---
