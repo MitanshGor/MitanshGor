@@ -81,11 +81,11 @@ I'm a software engineer in San José, California. I build backend and cloud syst
 ### ✍️ Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Reviewing SensorLM : suggests how sensor data can be used with LLM](https://dev.to/mitanshgor/reviewing-sensorlm-suggests-how-sensor-data-can-be-used-with-llm-3ip7)
 - [RL 9: Superhuman Achievement in Games &lpar;1992–1999&rpar;](https://dev.to/mitanshgor/rl-9-superhuman-achievement-in-games-1992-1999-457h)
 - [RL 8: Q-Learning, Model-Free Breakthroughs, and the Off-Policy Meta &lpar;1988–1994&rpar;](https://dev.to/mitanshgor/rl-8-q-learning-model-free-breakthroughs-and-the-off-policy-meta-1988-1994-277f)
 - [RL 7: How Machines Learned to Guess Better — Sutton, Barto &amp; Temporal Difference Learning](https://dev.to/mitanshgor/rl-7-how-machines-learned-to-guess-better-sutton-barto-temporal-difference-learning-1a1l)
 - [RL 6: Pleasure-Seeking Neurons and the Birth of Backpropagation &lpar;1972–1980&rpar;](https://dev.to/mitanshgor/rl-6-pleasure-seeking-neurons-and-the-birth-of-backpropagation-1972-1980-4b75)
-- [RL 5: Learning Automata and stochastic environments &lpar;1961–1974&rpar;](https://dev.to/mitanshgor/rl-5-learning-automata-and-stochastic-environments-1961-1974-2m96)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>➡️ Full series: <a href="https://dev.to/mitanshgor">dev.to/mitanshgor</a> · this list updates itself daily.</sub>
